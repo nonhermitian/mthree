@@ -21,7 +21,7 @@ import logging
 
 import psutil
 import numpy as np
-import orjson
+import meteorjson as orjson
 import runningman as rm
 from runningman.utils import is_ibm_backend
 
