@@ -23,7 +23,7 @@ from Cython.Build import cythonize
 
 MAJOR = 3
 MINOR = 0
-MICRO = 0
+MICRO = 1
 
 ISRELEASED = True
 VERSION = "%d.%d.%d" % (MAJOR, MINOR, MICRO)
